@@ -1,2 +1,58 @@
-# BoPoMo-Magic-Forest
-A gamified Bopomofo learning app for 5-year-old children with interactive phonics pairing and tone mechanics.
+# 🌳 波波摩魔法森林 (BoPoMo Magic Forest)
+
+> 專為 5 歲學齡前兒童設計的注音符號互動學習 APP。讓拼音像煉金術一樣神奇，讓聲調像雲霄飛車一樣好玩！
+
+## 🎯 專案願景 (Vision)
+針對學齡前兒童在學習注音符號時面臨的「抽象配對」與「聲調發音」兩大難題，透過**遊戲化 (Gamification)** 與 **具象化 (Visualization)** 的設計，將枯燥的發音練習轉化為直觀的魔法實驗與物理遊戲。
+
+## 💡 核心設計理念
+1.  **看不見的教學**：沉浸式遊戲體驗，無文字壓力 (No-text UI)。
+2.  **拼音即魔法**：將「聲母 + 韻母」具象化為「藥水混合」或「精靈融合」。
+3.  **聲調即物理**：將抽象的四聲轉化為「平路、爬坡、打勾、溜滑梯」的物理動作。
+
+## 🎮 主要遊戲功能 (Features)
+
+### 1. 魔法拼音台 (The Magic Mixing Table)
+* **目標**：理解拼音邏輯 (聲母 + 韻母 = 新聲音)。
+* **玩法**：
+    * 左側拖曳 **聲母精靈球** (藍色)。
+    * 右側拖曳 **韻母精靈球** (紅色)。
+    * 放入中央魔法鍋爐，發生碰撞融合動畫，變出對應的圖卡 (如：ㄅ + ㄚ = 爸)。
+
+### 2. 聲調過山車 (Tone Rollercoaster)
+* **目標**：透過手指肌肉記憶，矯正聲調發音。
+* **玩法**：
+    * 玩家需畫出正確的路徑讓角色通過地形。
+    * **一聲 (—)**：畫水平線 (飛機)。
+    * **二聲 (ˊ)**：畫上坡線 (爬山)。
+    * **三聲 (ˇ)**：畫打勾線 (彈簧床)。
+    * **四聲 (ˋ)**：畫下坡線 (溜滑梯)。
+
+### 3. 符號怪獸島 (Symbol Monsters)
+* **目標**：37 個注音符號的形狀與讀音認知。
+* **玩法**：描寫符號軌跡，喚醒沉睡的符號怪獸。
+
+### 4. 聲音圖鑑 (Sound Sticker Book)
+* **目標**：獎勵機制與複習。
+* **玩法**：收集成功配對的單字貼紙，點擊貼紙會發出聲音。
+
+## 🎨 設計規範 (Design Guidelines)
+* **Target Audience**: 4-6 歲兒童。
+* **UI Style**: 鮮豔、高對比、大按鈕 (44pt+)、圓角設計。
+* **Accessibility**: 全語音導覽 (Voice-over)，防誤觸設計。
+
+## 🛠️ 技術堆疊 (Tech Stack) - *[待定/建議]*
+* **Engine**: Unity (C#) 或 Godot (推薦用於豐富的物理與粒子特效)。
+* **Alternative**: Flutter / React Native (若以 2D UI 互動為主)。
+* **Target Platform**: iOS (iPad/iPhone), Android.
+
+## 📂 專案結構
+/Assets
+  /Audio (語音、音效)
+  /Sprites (角色、UI圖標)
+  /Animations (特效)
+/Scripts (遊戲邏輯)
+/Docs (設計文件)
+
+---
+*Created by [konyeay123-max](https://github.com/konyeay123-max)*
