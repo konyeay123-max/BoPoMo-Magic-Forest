@@ -1,0 +1,30 @@
+{
+  "initials": [
+    {
+      "id": "b",
+      "symbol": "ㄅ",
+      "type": "initial",
+      "image": "monster_b.png",
+      "sound": "sound_b.mp3",
+      "color": "blue"
+    },
+    {
+      "id": "p",
+      "symbol": "ㄆ",
+      "type": "initial",
+      "image": "monster_p.png",
+      "sound": "sound_p.mp3",
+      "color": "blue"
+    }
+  ],
+  "finals": [
+    {
+      "id": "a",
+      "symbol": "ㄚ",
+      "type": "final",
+      "image": "monster_a.png",
+      "sound": "sound_a.mp3",
+      "color": "red"
+    }
+  ]
+}
